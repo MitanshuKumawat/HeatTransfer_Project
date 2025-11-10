@@ -1,0 +1,1 @@
+The primary goal of this project is to create an accessible, user-friendly tool that allows students to simulate, ana- lyze, and understand complex fluid dynamics and heat transfer phenomena without need- ing deep expertise in command-line simulation software.
